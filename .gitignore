@@ -1,0 +1,27 @@
+# Virtual environment
+env/
+
+# Report files
+report.odt
+fin.zip
+archive.zip
+
+#dataset
+mnist_test.csv
+mnist_train.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+
+#saved model
+model.json
+
+#images
+img/
+wrongs/
